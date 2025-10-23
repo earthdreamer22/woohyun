@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>놀이터 - 신우현의 홈페이지</title>
+    <meta name="description" content="게임과 스포츠를 즐기는 놀이터입니다.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">신우현</a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="playground.html">🎯 놀이터</a></li>
+                <li><a href="learning.html">📖 배움터</a></li>
+                <li><a href="creativity.html">💭 이야기터</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 콘텐츠 -->
+    <main>
+        <!-- 히어로 섹션 -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>🎯 놀이터</h1>
+                    <p class="subtitle">게임과 스포츠를 즐기며 신나는 시간을 보내세요!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 콘텐츠 섹션 -->
+        <section class="section">
+            <div class="container">
+                <div class="card-grid">
+                    <article class="card" role="region" aria-labelledby="feature-baseball">
+                        <h3 id="feature-baseball">⚾ 프로야구</h3>
+                        <p>KBO 리그의 최신 경기 현황과 순위를 확인해보세요.</p>
+                        <a href="baseball.html" class="btn">경기 보기</a>
+                    </article>
+                    <article class="card" role="region" aria-labelledby="feature-baduk">
+                        <h3 id="feature-baduk">⚫ 바둑</h3>
+                        <p>AI와 바둑을 두며 실력을 향상시켜보세요.</p>
+                        <a href="baduk.html" class="btn">바둑 두기</a>
+                    </article>
+                    <article class="card" role="region" aria-labelledby="feature-game">
+                        <h3 id="feature-game">🧨 폭탄찾기</h3>
+                        <p>HTML 기반 Minesweeper 게임으로 집중력과 추리력을 키워보세요.</p>
+                        <a href="game.html" class="btn">게임하기</a>
+                    </article>
+                    <article class="card" role="region" aria-labelledby="feature-game2">
+                        <h3 id="feature-game2">🚀 캡틴 로저스</h3>
+                        <p>슈팅 액션 HTML5 게임으로 손맛을 느껴보세요.</p>
+                        <a href="game2.html" class="btn">게임하기</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 신우현의 홈페이지. 즐거운 시간 되세요! 😊</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
