@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신우현의 홈페이지</title>
+    <meta name="description" content="신우현의 개인 홈페이지입니다. 프로야구, 바둑, HTML5 게임을 즐겨보세요!">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">신우현</a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="playground.html">🎯 놀이터</a></li>
+                <li><a href="learning.html">📖 배움터</a></li>
+                <li><a href="creativity.html">💭 이야기터</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 콘텐츠 -->
+    <main>
+        <!-- 히어로 섹션 -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>안녕하세요! 👋</h1>
+                    <p><strong>신우현의 홈페이지</strong>에 오신 것을 환영합니다.</p>
+                    <p class="subtitle">놀이터, 배움터, 이야기터에서 즐거운 시간을 보내세요!</p>
+                    <div class="hero-actions">
+                        <a href="playground.html" class="btn">🎯 놀이터</a>
+                        <a href="learning.html" class="btn btn-secondary">📖 배움터</a>
+                        <a href="creativity.html" class="btn btn-secondary">💭 이야기터</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 메인 기능 소개 섹션 -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">카테고리 둘러보기</h2>
+                <div class="card-grid">
+                    <article class="card" role="region" aria-labelledby="category-playground">
+                        <h3 id="category-playground">🎯 놀이터</h3>
+                        <p>게임과 스포츠를 즐기며 신나는 시간을 보내세요!</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 1rem 0;">프로야구 · 바둑 · 폭탄찾기 · 캡틴 로저스</p>
+                        <a href="playground.html" class="btn">놀이터 가기</a>
+                    </article>
+                    <article class="card" role="region" aria-labelledby="category-learning">
+                        <h3 id="category-learning">📖 배움터</h3>
+                        <p>재미있게 배우고 연습하며 실력을 쌓아보세요!</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 1rem 0;">타자연습 · 가타카나 · 알파벳 · 패스워드 · 달모습</p>
+                        <a href="learning.html" class="btn">배움터 가기</a>
+                    </article>
+                    <article class="card" role="region" aria-labelledby="category-creativity">
+                        <h3 id="category-creativity">💭 이야기터</h3>
+                        <p>상상력을 발휘하고 따뜻한 마음을 나눠보세요!</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 1rem 0;">동화 만들기 · 저장된 동화 · 편지쓰기</p>
+                        <a href="creativity.html" class="btn">이야기터 가기</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 소개 섹션 -->
+        <section class="section">
+            <div class="container">
+                <div class="card-grid">
+                    <article class="card" role="region" aria-labelledby="about-hobby">
+                        <h3 id="about-hobby">🎯 취미</h3>
+                        <p>프로야구 관람과 바둑을 좋아하며, 다양한 게임도 즐깁니다.</p>
+                    </article>
+                    <article class="card" role="region" aria-labelledby="about-goal">
+                        <h3 id="about-goal">🌟 목표</h3>
+                        <p>재미있고 유용한 콘텐츠로 여러분께 즐거운 시간을 선사하고 싶습니다.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 추천 섹션 -->
+        <section class="section">
+            <div class="container">
+                <article class="card" style="text-align: center; padding: 3rem 2rem;" role="region" aria-labelledby="today-title">
+                    <h2 id="today-title" style="margin-bottom: 1rem;">오늘은 무엇을 해볼까요?</h2>
+                    <p style="margin-bottom: 2rem; color: var(--text-muted);">놀이터에서 게임하고, 배움터에서 공부하고, 이야기터에서 창작하세요!</p>
+                    <div class="hero-actions" style="justify-content: center;">
+                        <a href="playground.html" class="btn">🎯 놀이터</a>
+                        <a href="learning.html" class="btn btn-secondary">📖 배움터</a>
+                        <a href="creativity.html" class="btn btn-secondary">💭 이야기터</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 신우현의 홈페이지. 즐거운 시간 되세요! 😊</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
