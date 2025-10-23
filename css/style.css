@@ -159,6 +159,12 @@ main {
   color: var(--white);
 }
 
+/* 허브페이지 전용 - 컴팩트 히어로 섹션 */
+.hero.hero-compact {
+  min-height: auto;
+  padding: 1.5rem 2rem;
+}
+
 .hero-content {
   max-width: 720px;
 }
@@ -762,7 +768,11 @@ body.page-baseball footer {
   .hamburger {
     display: flex;
   }
-  
+
+  .hero.hero-compact {
+    padding: 0.5rem 1rem;
+  }
+
   .hero-content h1 {
     font-size: 2.5rem;
   }
