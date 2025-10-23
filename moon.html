@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>달모습보기 - 신우현의 홈페이지</title>
+    <meta name="description" content="Star Walk 달 달력을 통해 오늘의 달 위상을 바로 확인하세요.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/moon.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+</head>
+<body class="page-moon">
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">신우현</a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="baseball.html">프로야구</a></li>
+                <li><a href="baduk.html">바둑</a></li>
+                <li><a href="game.html">게임</a></li>
+                <li><a href="game2.html">게임2</a></li>
+                <li><a href="moon.html" class="active">달모습보기</a></li>
+                <li><a href="fairytale.html">동화 만들기</a></li>
+                <li><a href="typing.html">타자연습</a></li>
+                <li><a href="letters.html">편지쓰기</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section" id="moon-viewer">
+            <div class="container">
+                <div class="page-header">
+                    <h2>🌙 달모습보기</h2>
+                    <p>매일 바뀌는 달 위상을 Star Walk 달 달력으로 직접 확인해 보세요. 아래 화면은 실시간으로 업데이트되는 외부 서비스입니다.</p>
+                </div>
+
+                <div class="card moon-embed-card" role="region" aria-label="달 위상 달력">
+                    <div class="moon-iframe-container">
+                        <div class="loading" aria-hidden="true"></div>
+                        <iframe
+                            src="https://starwalk.space/ko/moon-calendar"
+                            title="Star Walk 달 위상 달력"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <p class="moon-embed-note">외부 사이트 정책에 따라 임베드가 보이지 않는 경우 아래 버튼을 눌러 새 탭에서 열어 주세요.</p>
+                    <a class="btn" href="https://starwalk.space/ko/moon-calendar" target="_blank" rel="noopener noreferrer">새 탭에서 달모습 보기</a>
+                </div>
+
+                <div class="card tip-card">
+                    <h3>이용 팁</h3>
+                    <p>달 달력은 Star Walk에서 제공하는 콘텐츠입니다. 네트워크 상태가 좋지 않거나 브라우저 보안 설정이 엄격하면 로딩에 시간이 걸릴 수 있습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" style="text-align: center;">
+                <a href="index.html" class="btn btn-secondary">🏠 홈으로 돌아가기</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 신우현의 홈페이지. 달모습보기로 오늘의 달을 확인하세요! 🌙</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
