@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한자 퀴즈 - 신우현의 홈페이지</title>
+    <meta name="description" content="뜻+음독 ↔ 한자 객관식으로 연습하는 한자 퀴즈 모음">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>??</text></svg>">
+</head>
+<body class="page-hanja-quiz">
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">신우현</a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="baseball.html">프로야구</a></li>
+                <li><a href="baduk.html">바둑</a></li>
+                <li><a href="game.html">게임</a></li>
+                <li><a href="game2.html">게임2</a></li>
+                <li><a href="moon.html">달모습보기</a></li>
+                <li><a href="fairytale.html">동화 만들기</a></li>
+                <li><a href="typing.html">타자연습</a></li>
+                <li><a href="katakana-speed.html">가타카나 스피드</a></li>
+                <li><a href="alphabet-speed.html">알파벳 스피드</a></li>
+                <li><a href="letters.html">편지쓰기</a></li>
+                <li><a href="passwordgame.html">패스워드 게임</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section learn-section">
+            <div class="container">
+                <div class="page-header">
+                    <h1>한자 퀴즈 모음</h1>
+                    <p>뜻+음독 ↔ 한자 문제를 코스별로 풀어보세요.</p>
+                </div>
+                <div class="quiz-selector">
+                    <button class="quiz-selector-btn is-active" type="button" data-target="life-match">생활·가족·학교 한자 맞추기</button>
+                    <button class="quiz-selector-btn" type="button" data-target="life-reverse">생활·가족·학교 뜻 맞추기</button>
+                    <button class="quiz-selector-btn" type="button" data-target="nature-match">자연·숫자·시간 한자 맞추기</button>
+                    <button class="quiz-selector-btn" type="button" data-target="nature-reverse">자연·숫자·시간 뜻 맞추기</button>
+                </div>
+                <div class="course-sections quiz-panels">
+                    <section class="course-section quiz-panel is-active" data-course="life" data-quiz-id="life-match" aria-labelledby="quiz-life-match-title">
+                        <div class="course-header">
+                            <h4 id="quiz-life-match-title">코스 1 · 뜻+음독 → 한자 고르기</h4>
+                            <p>생활·가족·학교 중심</p>
+                        </div>
+                        <div class="quiz-stage">
+                            <div class="quiz-card large" data-quiz="match">
+                                <div class="quiz-header">
+                                    <span class="quiz-badge">퀴즈 1</span>
+                                    <h5>뜻+음독 → 한자 고르기</h5>
+                                </div>
+                                <p class="quiz-question">뜻과 음독을 보고 맞는 한자를 골라요.</p>
+                                <div class="quiz-options"></div>
+                                <div class="quiz-actions">
+                                    <button class="btn btn-secondary quiz-next" type="button">다음 문제</button>
+                                </div>
+                                <p class="quiz-feedback" aria-live="polite"></p>
+                                <p class="quiz-result" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="course-section quiz-panel" data-course="life" data-quiz-id="life-reverse" aria-labelledby="quiz-life-reverse-title">
+                        <div class="course-header">
+                            <h4 id="quiz-life-reverse-title">코스 1 · 한자 → 뜻+음독 고르기</h4>
+                            <p>생활·가족·학교 중심</p>
+                        </div>
+                        <div class="quiz-stage">
+                            <div class="quiz-card large" data-quiz="reverse">
+                                <div class="quiz-header">
+                                    <span class="quiz-badge">퀴즈 2</span>
+                                    <h5>한자 → 뜻+음독 고르기</h5>
+                                </div>
+                                <p class="quiz-question">한자를 보고 뜻과 음독을 골라요.</p>
+                                <div class="quiz-options"></div>
+                                <div class="quiz-actions">
+                                    <button class="btn btn-secondary quiz-next" type="button">다음 문제</button>
+                                </div>
+                                <p class="quiz-feedback" aria-live="polite"></p>
+                                <p class="quiz-result" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="course-section quiz-panel" data-course="nature" data-quiz-id="nature-match" aria-labelledby="quiz-nature-match-title">
+                        <div class="course-header">
+                            <h4 id="quiz-nature-match-title">코스 2 · 뜻+음독 → 한자 고르기</h4>
+                            <p>자연·숫자·시간 중심</p>
+                        </div>
+                        <div class="quiz-stage">
+                            <div class="quiz-card large" data-quiz="match">
+                                <div class="quiz-header">
+                                    <span class="quiz-badge">퀴즈 1</span>
+                                    <h5>뜻+음독 → 한자 고르기</h5>
+                                </div>
+                                <p class="quiz-question">뜻과 음독을 보고 맞는 한자를 골라요.</p>
+                                <div class="quiz-options"></div>
+                                <div class="quiz-actions">
+                                    <button class="btn btn-secondary quiz-next" type="button">다음 문제</button>
+                                </div>
+                                <p class="quiz-feedback" aria-live="polite"></p>
+                                <p class="quiz-result" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="course-section quiz-panel" data-course="nature" data-quiz-id="nature-reverse" aria-labelledby="quiz-nature-reverse-title">
+                        <div class="course-header">
+                            <h4 id="quiz-nature-reverse-title">코스 2 · 한자 → 뜻+음독 고르기</h4>
+                            <p>자연·숫자·시간 중심</p>
+                        </div>
+                        <div class="quiz-stage">
+                            <div class="quiz-card large" data-quiz="reverse">
+                                <div class="quiz-header">
+                                    <span class="quiz-badge">퀴즈 2</span>
+                                    <h5>한자 → 뜻+음독 고르기</h5>
+                                </div>
+                                <p class="quiz-question">한자를 보고 뜻과 음독을 골라요.</p>
+                                <div class="quiz-options"></div>
+                                <div class="quiz-actions">
+                                    <button class="btn btn-secondary quiz-next" type="button">다음 문제</button>
+                                </div>
+                                <p class="quiz-feedback" aria-live="polite"></p>
+                                <p class="quiz-result" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div class="hero-actions" style="justify-content: center;">
+                    <a href="hanja-course-1.html" class="btn btn-secondary">코스 1 카드</a>
+                    <a href="hanja-course-2.html" class="btn btn-secondary">코스 2 카드</a>
+                    <a href="index.html" class="btn">홈으로</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 신우현의 홈페이지. 즐거운 시간 되세요! ??</p>
+        </div>
+    </footer>
+
+    <script src="js/hanja-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
