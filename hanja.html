@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한자공부 - 신우현의 홈페이지</title>
+    <meta name="description" content="한자공부 코스와 퀴즈를 한눈에 확인하는 페이지입니다.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">신우현</a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="playground.html">🎯 놀이터</a></li>
+                <li><a href="learning.html">📖 배움터</a></li>
+                <li><a href="creativity.html">💭 이야기터</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 콘텐츠 -->
+    <main>
+        <!-- 히어로 섹션 -->
+        <section class="hero hero-compact">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>한자공부</h1>
+                    <p class="subtitle">한국어문회 8급·7급 150자를 주제별로 익혀요.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 한자공부 섹션 -->
+        <section class="section learn-section">
+            <div class="container">
+                <div class="learning-layout">
+                    <article class="learning-card hanja-overview" role="region" aria-labelledby="learning-hanja-title">
+                        <div class="learning-card-header">
+                            <span class="learning-icon" aria-hidden="true">📘</span>
+                            <div>
+                                <h3 id="learning-hanja-title">생활 주제 중심 한자</h3>
+                                <p class="learning-meta">생활·가족·학교, 자연·숫자·시간으로 나눴어요.</p>
+                            </div>
+                        </div>
+                        <ul class="learning-list">
+                            <li><strong>짧게 반복</strong>: 하루 5자, 주 25자 구성</li>
+                            <li><strong>뜻+음독 퀴즈</strong>: 10문제씩 풀고 결과 확인</li>
+                        </ul>
+                        <div class="course-links">
+                            <a class="course-link-card" href="hanja-course-1.html">
+                                <span class="course-link-icon">📘</span>
+                                <div>
+                                    <h4>코스 1</h4>
+                                    <p>생활·가족·학교 중심 카드</p>
+                                </div>
+                            </a>
+                            <a class="course-link-card" href="hanja-course-2.html">
+                                <span class="course-link-icon">📗</span>
+                                <div>
+                                    <h4>코스 2</h4>
+                                    <p>자연·숫자·시간 중심 카드</p>
+                                </div>
+                            </a>
+                            <a class="course-link-card" href="hanja-quiz.html">
+                                <span class="course-link-icon">🧩</span>
+                                <div>
+                                    <h4>퀴즈 모음</h4>
+                                    <p>뜻+음독 ↔ 한자 객관식</p>
+                                </div>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 신우현의 홈페이지. 즐거운 시간 되세요! 😊</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
